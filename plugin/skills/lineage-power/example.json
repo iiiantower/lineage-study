@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "scope": "逐代收束图 · 虚构演示",
+  "nodes": [
+    {
+      "id": "a",
+      "name": "虚构创作者 A",
+      "kind": "person"
+    },
+    {
+      "id": "b",
+      "name": "虚构创作者 B",
+      "kind": "person"
+    },
+    {
+      "id": "c",
+      "name": "虚构创作者 C",
+      "kind": "person"
+    },
+    {
+      "id": "d",
+      "name": "虚构创作者 D",
+      "kind": "person"
+    },
+    {
+      "id": "e",
+      "name": "虚构创作者 E",
+      "kind": "person"
+    },
+    {
+      "id": "f",
+      "name": "虚构创作者 F",
+      "kind": "person"
+    },
+    {
+      "id": "g",
+      "name": "虚构创作者 G",
+      "kind": "person"
+    },
+    {
+      "id": "h",
+      "name": "虚构创作者 H",
+      "kind": "person"
+    },
+    {
+      "id": "i",
+      "name": "虚构创作者 I",
+      "kind": "person"
+    }
+  ],
+  "claims": [
+    {
+      "id": "af",
+      "from": "f",
+      "to": "a",
+      "verb": "指导",
+      "text": "f指导了a",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2010
+    },
+    {
+      "id": "bf",
+      "from": "f",
+      "to": "b",
+      "verb": "指导",
+      "text": "f指导了b",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2010
+    },
+    {
+      "id": "cg",
+      "from": "g",
+      "to": "c",
+      "verb": "指导",
+      "text": "g指导了c",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2010
+    },
+    {
+      "id": "dg",
+      "from": "g",
+      "to": "d",
+      "verb": "指导",
+      "text": "g指导了d",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2010
+    },
+    {
+      "id": "eh",
+      "from": "h",
+      "to": "e",
+      "verb": "指导",
+      "text": "h指导了e",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2010
+    },
+    {
+      "id": "fi",
+      "from": "i",
+      "to": "f",
+      "verb": "指导",
+      "text": "i指导了f",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2000
+    },
+    {
+      "id": "gi",
+      "from": "i",
+      "to": "g",
+      "verb": "指导",
+      "text": "i指导了g",
+      "refs": [
+        "s"
+      ],
+      "status": "verified",
+      "year": 2000
+    }
+  ],
+  "sources": [
+    {
+      "id": "s",
+      "title": "虚构记录",
+      "locator": "测试页",
+      "origin": "demo"
+    }
+  ],
+  "extra": {
+    "power": [
+      {
+        "title": "入选者 · 模拟",
+        "frame": "虚构名单",
+        "period": "2020",
+        "method": "每人一票",
+        "limitation": "仅用于测试，不代表现实。",
+        "reverse": "模拟名册复算",
+        "stop": "模拟缺口未决",
+        "k": 1,
+        "population": 5,
+        "sampling": "census",
+        "depth": 2,
+        "rows": [
+          {
+            "id": "机会1",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "a",
+                  "f",
+                  "i"
+                ],
+                "proof": [
+                  "af",
+                  "fi"
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          },
+          {
+            "id": "机会2",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "b",
+                  "f",
+                  "i"
+                ],
+                "proof": [
+                  "bf",
+                  "fi"
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          },
+          {
+            "id": "机会3",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "c",
+                  "g",
+                  "i"
+                ],
+                "proof": [
+                  "cg",
+                  "gi"
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          },
+          {
+            "id": "机会4",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "d",
+                  "g",
+                  null
+                ],
+                "proof": [
+                  "dg",
+                  null
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          },
+          {
+            "id": "机会5",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "e",
+                  "h",
+                  null
+                ],
+                "proof": [
+                  "eh",
+                  null
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "早期组 · 模拟",
+        "frame": "虚构名单",
+        "period": "2020",
+        "method": "每人一票",
+        "limitation": "仅用于测试，不代表现实。",
+        "reverse": "模拟名册复算",
+        "stop": "模拟缺口未决",
+        "k": 1,
+        "population": 3,
+        "sampling": "census",
+        "depth": 2,
+        "rows": [
+          {
+            "id": "机会1",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "a",
+                  "f",
+                  "i"
+                ],
+                "proof": [
+                  "af",
+                  "fi"
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          },
+          {
+            "id": "机会2",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "b",
+                  "f",
+                  "i"
+                ],
+                "proof": [
+                  "bf",
+                  "fi"
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          },
+          {
+            "id": "机会3",
+            "ref": "s",
+            "paths": [
+              {
+                "share": 1,
+                "ids": [
+                  "c",
+                  "g",
+                  "i"
+                ],
+                "proof": [
+                  "cg",
+                  "gi"
+                ],
+                "gap": "上代档案未公开"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "main": [
+    "fi",
+    "af"
+  ],
+  "powerMode": "on"
+}

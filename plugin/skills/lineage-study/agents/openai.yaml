@@ -1,0 +1,4 @@
+interface:
+  display_name: "lineage-study"
+  short_description: "Trace influences, map a family tree and tell its stories."
+  default_prompt: "用 $lineage-study 深度研究我感兴趣的领域，追踪人物、作品和方法的传承，制作可交互的图文谱系和故事书。"

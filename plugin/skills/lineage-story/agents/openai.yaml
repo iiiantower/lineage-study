@@ -1,0 +1,4 @@
+interface:
+  display_name: "谱系故事与讲座"
+  short_description: "把可核查的传承材料写成容易理解和复述的人物故事与讲稿"
+  default_prompt: "用 $lineage-story 把已有资料写成给外行听的故事，检查记忆点与事实。"

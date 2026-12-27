@@ -1,0 +1,4 @@
+interface:
+  display_name: "谱系调研与分析"
+  short_description: "从人物、作品或方法反查传承，核验来源并指出缺口和分歧"
+  default_prompt: "用 $lineage-research 从我指定的对象追溯传承，换入口反查并报告证据边界。"

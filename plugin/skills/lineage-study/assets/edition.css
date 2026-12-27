@@ -1,0 +1,31 @@
+body{background:var(--paper);color:var(--ink)}
+#story-panel{--story-paper:var(--sheet);--story-ink:var(--ink);--story-terracotta:var(--accent)}
+#mast h1,#story-title,.story-scene h3,.story-copy p,.story-intro p.story-lead{font-family:var(--bookFont)}
+#story-panel .story-copy p{font-size:var(--typeSize);line-height:1.95}
+#story-panel .story-scene h3{color:var(--accent);font-size:1.45em}
+#story-panel .story-page{border:0;border-radius:0}
+#story-panel .story-contents [aria-current=step],#story-panel .part-title,#story-panel a{color:var(--accent)}
+#network-panel,#network-panel #tree-scroll,#network-svg{background:var(--sheet)}
+#atlas-layout .spine-tabs [aria-selected=true],#pick,.view-tabs [aria-selected=true]{background:var(--accent);color:var(--sheet)}
+[data-layout=column] .story-scene,[data-layout=column] .story-intro,.story-scene:not(:has(.story-scene-figures)),.story-intro:not(:has(figure)){display:block;max-width:740px;margin-inline:auto}
+[data-layout=column] .story-scene-figures{margin-top:24px}
+[data-layout=column] #story-title{font-weight:500;letter-spacing:.03em}
+[data-drawing=draft] .story-page{border-top:3px solid var(--accent)!important}
+[data-drawing=draft] .story-kicker{letter-spacing:.15em;font-family:monospace}
+.plate{grid-column:1/-1;margin:24px auto;width:min(100%,690px);background:var(--paper);padding:15px;line-height:1.7;font-size:14px}
+.plate button{display:block;margin:10px auto;padding:0;width:100%;border:none;background:transparent}
+.plate button,.story-image img{cursor:zoom-in}
+:is(.plate,#plate-dialog) svg{display:block;width:100%;color:var(--accent);font:19px var(--bookFont);fill:var(--ink)}
+.piece rect{fill:var(--sheet);stroke:var(--accent)}
+[data-drawing=wash] .piece rect{fill:color-mix(in srgb,var(--accent) 10%,var(--sheet));stroke:none}
+[data-drawing=draft] .plate{background-image:linear-gradient(#708ca018 1px,transparent 1px),linear-gradient(90deg,#708ca018 1px,transparent 1px);background-size:18px 18px}
+[data-interaction=trace] .plate:has(.piece:hover) .piece:not(:hover){opacity:.42}
+[data-interaction=trace] .piece:hover rect{stroke-width:3}
+#plate-dialog{margin:auto;width:min(850px,95vw);padding:16px;border:0;background:var(--sheet);max-height:94vh;overflow:auto}
+#plate-dialog::backdrop{background:#172626bb}
+#plate-dialog img{width:100%;max-height:77vh;object-fit:contain}
+#plate-dialog svg{min-width:480px}
+#reading-meter{position:fixed;top:0;left:0;width:100%;height:3px;border:0;accent-color:var(--accent);z-index:10}
+#reading-meter::-webkit-progress-bar{background:transparent}
+#reading-meter::-webkit-progress-value{background:var(--accent)}
+[data-interaction=trace] #reading-meter,body:has(#story-panel[hidden]) #reading-meter{display:none}

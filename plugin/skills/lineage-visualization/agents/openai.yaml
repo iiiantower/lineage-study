@@ -1,0 +1,4 @@
+interface:
+  display_name: "谱系可视化"
+  short_description: "Build interactive family trees and evidence maps."
+  default_prompt: "用 $lineage-visualization 制作带出处的交互式传承树。"

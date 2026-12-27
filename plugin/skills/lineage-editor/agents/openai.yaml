@@ -1,0 +1,4 @@
+interface:
+  display_name: "谱系总编辑"
+  short_description: "Find the story, shape the book and test reader recall."
+  default_prompt: "用 $lineage-editor 从材料中发现故事，比较三种结构，策划序章并检查全书的记忆点。"

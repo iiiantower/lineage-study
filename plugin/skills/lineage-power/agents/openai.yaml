@@ -1,0 +1,4 @@
+interface:
+  display_name: "lineage-power"
+  short_description: "Measure concentration and trace shared origins across generations."
+  default_prompt: "用 $lineage-power 分析关键机会、逐代来源及资料缺口。"
